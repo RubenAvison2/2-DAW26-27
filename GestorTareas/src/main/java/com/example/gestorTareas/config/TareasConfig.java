@@ -1,17 +1,17 @@
-package com.example.videoclub.config;
+package com.example.gestorTareas.config;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.client.RestClient;
 
 @Configuration
-public class SeriesConfig {
+public class TareasConfig {
 
-    @Value("${servicios.series.url}")
-    private String seriesUrl;
+    @Value("${servicios.tareas.url}")
+    private String tareasUrl;
 
     @Bean
     public RestClient seriesRestClient(RestClient.Builder builder) {
-        return builder.baseUrl(seriesUrl).build();
+        return builder.baseUrl(tareasUrl).build();
     }
 }
